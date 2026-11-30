@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-11-24T04:29:22.177Z",
+ "generatedAt": "2026-11-30T01:41:30.904Z",
  "images": {
   "bench-press": "https://apilyfta.com/static/GymvisualPNG/00251101-Barbell-Bench-Press_Chest-FIX_small.png",
   "biceps-curl": "https://apilyfta.com/static/GymvisualPNG/16071101-Cable-Biceps-Curl-(SZ-bar)_Upper-arms_small.png",
@@ -33,6 +33,7 @@
   "lever-standing-calf-raise": "https://apilyfta.com/static/GymvisualPNG/06051101-Lever-Standing-Calf-Raise_Calf_small.png",
   "lever-total-abdominal-crunch": "https://apilyfta.com/static/GymvisualPNG/18571101-Lever-Total-Abdominal-Crunch_Waist_small.png",
   "pulldown": "https://apilyfta.com/static/GymvisualPNG/01971101-Cable-Pulldown-(pro-lat-bar)_Back_small.png",
+  "reverse-grip-biceps-curl": "https://apilyfta.com/static/GymvisualPNG/16081101-Cable-Reverse-Grip-Biceps-Curl-(SZ-bar)_Upper-arms_small.png",
   "rowing": "https://apilyfta.com/static/GymvisualPNG/11611101-Rowing-(with-rowing-machine)_Cardio_small.png",
   "run-on-treadmill": "https://apilyfta.com/static/GymvisualPNG/21971101-Run-on-Treadmill-(female)_Cardio_small.png",
   "seated-shoulder-press": "https://apilyfta.com/static/GymvisualPNG/04051101-Dumbbell-Seated-Shoulder-Press_Shoulders_small.png",
@@ -14021,6 +14022,250 @@
       {
        "w": 80,
        "r": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2026-11-29-mell-bicepsz",
+   "date": "2026-11-29",
+   "time": "12:42",
+   "title": "Mell/Bicepsz",
+   "volume": 9170,
+   "cardio": [
+    {
+     "name": "Run on Treadmill",
+     "duration": 420,
+     "distance": 1
+    }
+   ],
+   "exercises": [
+    {
+     "slug": "close-grip-preacher-curl",
+     "name": "Close Grip Preacher Curl",
+     "sets": [
+      {
+       "w": 50,
+       "r": 10,
+       "pr": [
+        {
+         "type": 1,
+         "level": 3
+        }
+       ]
+      },
+      {
+       "w": 40,
+       "r": 13
+      }
+     ]
+    },
+    {
+     "slug": "lever-incline-chest-press",
+     "name": "Lever Incline Chest Press",
+     "sets": [
+      {
+       "w": 70,
+       "r": 10,
+       "pr": [
+        {
+         "type": 1,
+         "level": 1
+        }
+       ]
+      },
+      {
+       "w": 60,
+       "r": 11
+      }
+     ]
+    },
+    {
+     "slug": "cable-one-arm-biceps-curl",
+     "name": "Cable One Arm Biceps Curl",
+     "sets": [
+      {
+       "w": 24,
+       "r": 8,
+       "pr": [
+        {
+         "type": 1,
+         "level": 1
+        },
+        {
+         "type": 2,
+         "level": 1
+        }
+       ]
+      },
+      {
+       "w": 20,
+       "r": 11
+      }
+     ]
+    },
+    {
+     "slug": "lever-decline-chest-press",
+     "name": "Lever Decline Chest Press",
+     "sets": [
+      {
+       "w": 90,
+       "r": 9,
+       "pr": [
+        {
+         "type": 1,
+         "level": 2
+        }
+       ]
+      },
+      {
+       "w": 80,
+       "r": 9
+      }
+     ]
+    },
+    {
+     "slug": "biceps-curl",
+     "name": "Biceps Curl",
+     "sets": [
+      {
+       "w": 48,
+       "r": 11,
+       "pr": [
+        {
+         "type": 1,
+         "level": 2
+        },
+        {
+         "type": 3,
+         "level": 2
+        }
+       ]
+      },
+      {
+       "w": 40,
+       "r": 12,
+       "pr": [
+        {
+         "type": 3,
+         "level": 3
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "lever-seated-fly",
+     "name": "Lever Seated Fly",
+     "sets": [
+      {
+       "w": 85,
+       "r": 8,
+       "pr": [
+        {
+         "type": 1,
+         "level": 2
+        },
+        {
+         "type": 2,
+         "level": 1
+        }
+       ]
+      },
+      {
+       "w": 70,
+       "r": 11
+      }
+     ]
+    },
+    {
+     "slug": "lever-pec-deck-fly",
+     "name": "Lever Pec Deck Fly",
+     "sets": [
+      {
+       "w": 55,
+       "r": 10,
+       "pr": [
+        {
+         "type": 1,
+         "level": 3
+        },
+        {
+         "type": 3,
+         "level": 3
+        }
+       ]
+      },
+      {
+       "w": 45,
+       "r": 11
+      }
+     ]
+    },
+    {
+     "slug": "reverse-grip-biceps-curl",
+     "name": "Reverse Grip Biceps Curl",
+     "sets": [
+      {
+       "w": 32,
+       "r": 10,
+       "pr": [
+        {
+         "type": 1,
+         "level": 1
+        }
+       ]
+      },
+      {
+       "w": 32,
+       "r": 10
+      },
+      {
+       "w": 32,
+       "r": 10
+      }
+     ]
+    },
+    {
+     "slug": "cable-single-arm-triceps-pushdown-rope-attachment",
+     "name": "Cable Single Arm Triceps Pushdown (Rope Attachment)",
+     "sets": [
+      {
+       "w": 20,
+       "r": 8,
+       "pr": [
+        {
+         "type": 1,
+         "level": 1
+        },
+        {
+         "type": 2,
+         "level": 1
+        }
+       ]
+      },
+      {
+       "w": 15,
+       "r": 15,
+       "pr": [
+        {
+         "type": 1,
+         "level": 2
+        },
+        {
+         "type": 2,
+         "level": 2
+        },
+        {
+         "type": 3,
+         "level": 1
+        },
+        {
+         "type": 4,
+         "level": 1
+        }
+       ]
       }
      ]
     }
