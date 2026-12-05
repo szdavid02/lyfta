@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-03T20:21:06.028Z",
+ "generatedAt": "2026-12-05T02:08:12.600Z",
  "images": {
   "bench-press": "https://apilyfta.com/static/GymvisualPNG/00251101-Barbell-Bench-Press_Chest-FIX_small.png",
   "biceps-curl": "https://apilyfta.com/static/GymvisualPNG/16071101-Cable-Biceps-Curl-(SZ-bar)_Upper-arms_small.png",
@@ -23,6 +23,7 @@
   "lever-leg-extension": "https://apilyfta.com/static/GymvisualPNG/05851101-Lever-Leg-Extension_Thighs_small.png",
   "lever-narrow-grip-seated-row": "https://apilyfta.com/static/GymvisualPNG/05881101-Lever-Narrow-Grip-Seated-Row-(plate-loaded)_Back_small.png",
   "lever-pec-deck-fly": "https://apilyfta.com/static/GymvisualPNG/10301101-Lever-Pec-Deck-Fly_Chest_small.png",
+  "lever-seated-crunch": "https://apilyfta.com/static/GymvisualPNG/14521101-Lever-Seated-Crunch_Waist_small.png",
   "lever-seated-fly": "https://apilyfta.com/static/GymvisualPNG/05961101-Lever-Seated-Fly_Chest_small.png",
   "lever-seated-leg-press": "https://apilyfta.com/static/GymvisualPNG/22671101-Lever-Seated-Leg-Press_Thighs_small.png",
   "lever-seated-reverse-fly": "https://apilyfta.com/static/GymvisualPNG/06021101-Lever-Seated-Reverse-Fly_Shoulders_small.png",
@@ -14716,6 +14717,240 @@
       {
        "w": 45,
        "r": 12
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2026-12-04-hat-vall",
+   "date": "2026-12-04",
+   "time": "18:04",
+   "title": "Hát/Váll",
+   "volume": 8390,
+   "cardio": [
+    {
+     "name": "Run on Treadmill",
+     "duration": 600,
+     "distance": 1
+    }
+   ],
+   "exercises": [
+    {
+     "slug": "lever-seated-shoulder-press",
+     "name": "Lever Seated Shoulder Press",
+     "sets": [
+      {
+       "w": 45,
+       "r": 8,
+       "pr": [
+        {
+         "type": 1,
+         "level": 1
+        },
+        {
+         "type": 2,
+         "level": 1
+        }
+       ]
+      },
+      {
+       "w": 30,
+       "r": 14,
+       "pr": [
+        {
+         "type": 3,
+         "level": 3
+        },
+        {
+         "type": 4,
+         "level": 1
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "pulldown",
+     "name": "Pulldown",
+     "sets": [
+      {
+       "w": 60,
+       "r": 12,
+       "pr": [
+        {
+         "type": 1,
+         "level": 2
+        }
+       ]
+      },
+      {
+       "w": 56,
+       "r": 13,
+       "pr": [
+        {
+         "type": 1,
+         "level": 3
+        },
+        {
+         "type": 3,
+         "level": 3
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "lever-lateral-raise",
+     "name": "Lever Lateral Raise",
+     "sets": [
+      {
+       "w": 40,
+       "r": 13,
+       "pr": [
+        {
+         "type": 1,
+         "level": 1
+        },
+        {
+         "type": 3,
+         "level": 1
+        }
+       ]
+      },
+      {
+       "w": 35,
+       "r": 12
+      }
+     ]
+    },
+    {
+     "slug": "straight-back-seated-row",
+     "name": "Straight Back Seated Row",
+     "sets": [
+      {
+       "w": 55,
+       "r": 10
+      },
+      {
+       "w": 45,
+       "r": 12
+      }
+     ]
+    },
+    {
+     "slug": "cable-standing-reverse-grip-curl",
+     "name": "Cable Standing Reverse Grip Curl",
+     "sets": [
+      {
+       "w": 36,
+       "r": 8,
+       "pr": [
+        {
+         "type": 1,
+         "level": 1
+        },
+        {
+         "type": 2,
+         "level": 1
+        }
+       ]
+      },
+      {
+       "w": 32,
+       "r": 12,
+       "pr": [
+        {
+         "type": 1,
+         "level": 2
+        },
+        {
+         "type": 2,
+         "level": 2
+        },
+        {
+         "type": 3,
+         "level": 2
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "lever-seated-row",
+     "name": "Lever Seated Row",
+     "sets": [
+      {
+       "w": 50,
+       "r": 10,
+       "pr": [
+        {
+         "type": 1,
+         "level": 2
+        },
+        {
+         "type": 3,
+         "level": 2
+        }
+       ]
+      },
+      {
+       "w": 40,
+       "r": 10
+      }
+     ]
+    },
+    {
+     "slug": "lever-total-abdominal-crunch",
+     "name": "Lever Total Abdominal Crunch",
+     "sets": [
+      {
+       "w": 75,
+       "r": 12,
+       "pr": [
+        {
+         "type": 1,
+         "level": 2
+        }
+       ]
+      },
+      {
+       "w": 70,
+       "r": 18,
+       "pr": [
+        {
+         "type": 1,
+         "level": 1
+        },
+        {
+         "type": 3,
+         "level": 1
+        },
+        {
+         "type": 4,
+         "level": 2
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "lever-seated-crunch",
+     "name": "Lever Seated Crunch",
+     "sets": [
+      {
+       "w": 20,
+       "r": 10,
+       "pr": [
+        {
+         "type": 1,
+         "level": 1
+        }
+       ]
+      },
+      {
+       "w": 20,
+       "r": 10
       }
      ]
     }
