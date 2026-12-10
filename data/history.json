@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-05T02:08:12.600Z",
+ "generatedAt": "2026-12-10T08:38:33.923Z",
  "images": {
   "bench-press": "https://apilyfta.com/static/GymvisualPNG/00251101-Barbell-Bench-Press_Chest-FIX_small.png",
   "biceps-curl": "https://apilyfta.com/static/GymvisualPNG/16071101-Cable-Biceps-Curl-(SZ-bar)_Upper-arms_small.png",
@@ -39,7 +39,7 @@
   "run-on-treadmill": "https://apilyfta.com/static/GymvisualPNG/21971101-Run-on-Treadmill-(female)_Cardio_small.png",
   "seated-shoulder-press": "https://apilyfta.com/static/GymvisualPNG/04051101-Dumbbell-Seated-Shoulder-Press_Shoulders_small.png",
   "straight-back-seated-row": "https://apilyfta.com/static/GymvisualPNG/02391101-Cable-Straight-Back-Seated-Row_Back_small.png",
-  "triceps-pushdown": "https://apilyfta.com/static/GymvisualPNG/02411101-Cable-Triceps-Pushdown-(V-bar-attachment)_Upper-Arms_small.png",
+  "triceps-pushdown": "https://apilyfta.com/static/GymvisualPNG/16051101-Cable-Triceps-Pushdown-(SZ-bar)_Upper-arms_small.png",
   "vertical-leg-raise": "https://apilyfta.com/static/GymvisualPNG/36231101-Vertical-Leg-Raise-(on-parallel-bars)-(female)-(VERSION-2)_Hips_small.png"
  },
  "sessions": [
@@ -14951,6 +14951,240 @@
       {
        "w": 20,
        "r": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2026-12-09-mell-bicepsz",
+   "date": "2026-12-09",
+   "time": "18:12",
+   "title": "Mell/Bicepsz",
+   "volume": 10513,
+   "cardio": [
+    {
+     "name": "Run on Treadmill",
+     "duration": 420,
+     "distance": 1
+    }
+   ],
+   "exercises": [
+    {
+     "slug": "close-grip-preacher-curl",
+     "name": "Close Grip Preacher Curl",
+     "sets": [
+      {
+       "w": 55,
+       "r": 8,
+       "pr": [
+        {
+         "type": 1,
+         "level": 2
+        },
+        {
+         "type": 2,
+         "level": 1
+        }
+       ]
+      },
+      {
+       "w": 45,
+       "r": 12
+      }
+     ]
+    },
+    {
+     "slug": "lever-incline-chest-press",
+     "name": "Lever Incline Chest Press",
+     "sets": [
+      {
+       "w": 70,
+       "r": 11,
+       "pr": [
+        {
+         "type": 1,
+         "level": 1
+        },
+        {
+         "type": 3,
+         "level": 1
+        }
+       ]
+      },
+      {
+       "w": 60,
+       "r": 12
+      }
+     ]
+    },
+    {
+     "slug": "cable-one-arm-biceps-curl",
+     "name": "Cable One Arm Biceps Curl",
+     "sets": [
+      {
+       "w": 24,
+       "r": 7,
+       "pr": [
+        {
+         "type": 1,
+         "level": 3
+        },
+        {
+         "type": 2,
+         "level": 3
+        }
+       ]
+      },
+      {
+       "w": 20,
+       "r": 11
+      }
+     ]
+    },
+    {
+     "slug": "lever-seated-fly",
+     "name": "Lever Seated Fly",
+     "sets": [
+      {
+       "w": 85,
+       "r": 9,
+       "pr": [
+        {
+         "type": 1,
+         "level": 2
+        },
+        {
+         "type": 2,
+         "level": 3
+        }
+       ]
+      },
+      {
+       "w": 70,
+       "r": 13
+      }
+     ]
+    },
+    {
+     "slug": "biceps-curl",
+     "name": "Biceps Curl",
+     "sets": [
+      {
+       "w": 50,
+       "r": 7,
+       "pr": [
+        {
+         "type": 2,
+         "level": 1
+        }
+       ]
+      },
+      {
+       "w": 40,
+       "r": 13
+      }
+     ]
+    },
+    {
+     "slug": "lever-decline-chest-press",
+     "name": "Lever Decline Chest Press",
+     "sets": [
+      {
+       "w": 95,
+       "r": 7,
+       "pr": [
+        {
+         "type": 1,
+         "level": 3
+        },
+        {
+         "type": 2,
+         "level": 1
+        }
+       ]
+      },
+      {
+       "w": 80,
+       "r": 8
+      }
+     ]
+    },
+    {
+     "slug": "lever-total-abdominal-crunch",
+     "name": "Lever Total Abdominal Crunch",
+     "sets": [
+      {
+       "w": 80,
+       "r": 6,
+       "pr": [
+        {
+         "type": 2,
+         "level": 2
+        }
+       ]
+      },
+      {
+       "w": 70,
+       "r": 18,
+       "pr": [
+        {
+         "type": 1,
+         "level": 2
+        },
+        {
+         "type": 3,
+         "level": 2
+        },
+        {
+         "type": 4,
+         "level": 3
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "triceps-pushdown",
+     "name": "Triceps Pushdown",
+     "sets": [
+      {
+       "w": 48,
+       "r": 10,
+       "pr": [
+        {
+         "type": 1,
+         "level": 1
+        }
+       ]
+      },
+      {
+       "w": 44,
+       "r": 10
+      }
+     ]
+    },
+    {
+     "slug": "lever-pec-deck-fly",
+     "name": "Lever Pec Deck Fly",
+     "sets": [
+      {
+       "w": 55,
+       "r": 11,
+       "pr": [
+        {
+         "type": 1,
+         "level": 3
+        },
+        {
+         "type": 3,
+         "level": 3
+        }
+       ]
+      },
+      {
+       "w": 45,
+       "r": 12
       }
      ]
     }
